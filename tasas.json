@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-07",
+  "bancos": [
+    { "nombre": "Mifel", "tramos": [ { "tasaPb": 1000 } ] },
+    { "nombre": "Nu", "tramos": [ { "tasaPb": 1300 } ] },
+    {
+      "nombre": "Openbank",
+      "tramos": [ { "hasta": 3000000, "tasaPb": 1300 }, { "tasaPb": 650 } ],
+      "nota": "13% en los primeros $30,000 y 6.5% en el excedente. Pide una compra con la tarjeta al inicio de cada mes.",
+      "requisito": { "compras": 1, "modo": "DESDE_CUMPLIR", "tasaSinCumplirPb": 650 }
+    }
+  ]
+}
